@@ -547,12 +547,11 @@
 >
 > [https://cvc97.github.io/Cat-Behaviour/](https://cvc97.github.io/Cat-Behaviour/)
 
-### Gyroscope Precession
 
-> This 3-dimensional simulation of a precessing gyroscope was build using the **games engine ``Unity``, controlled by ``C#`` scripts**.
-> It is held in a dark, noir-ish style, with one of the vector arrows coloured in the blood of the yellow bastard from Sin City.
->
-> [https://cvc97.github.io/Ilias-Precession-Module-Simulation/](https://cvc97.github.io/Ilias-Precession-Module-Simulation/)
+---
+
+> [!CAUTION]
+> Everything below is significantly vibe-coded.
 
 ---
 
@@ -578,3 +577,23 @@
 > build with the games engine Unity, and controlled by C# scripts (also vibe-coded). 
 >
 > [https://interapt.uni-goettingen.de/precession/](https://interapt.uni-goettingen.de/precession/)
+
+
+---
+
+# Engine-Based Simulations
+
+### Gyroscope Precession
+
+> This 3-dimensional simulation of a precessing gyroscope was build using the **games engine ``Unity``, controlled by ``C#`` scripts**.
+> While it was written by myself, I did follow a very rigorous (interactive) tutorial givent to me by Claude.
+> It is held in a dark, noir-ish style, with one of the vector arrows coloured in the blood of the yellow bastard from Sin City.
+>
+> [https://cvc97.github.io/Ilias-Precession-Module-Simulation/](https://cvc97.github.io/Ilias-Precession-Module-Simulation/)
+
+## Simulations Hub
+
+> This repository contains a collection of visually impressive ``Unity`` simulations **completely vibe-coded** by Claude.
+> I can "proudly" say that not a single line of code here was written by myself, but the results speak for itself.
+>
+> [https://cvc97.github.io/Unity-Simulations/](https://cvc97.github.io/Unity-Simulations/)
